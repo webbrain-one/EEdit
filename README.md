@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <h1>EEdit ⚡️：Rethinking the Spatial and Temporal Redundancy for Efficient Image Editing</h1>
 </div>
@@ -149,12 +151,10 @@ input
 │   │   │   ├── 1_artificial
 │   │   │   │   ├── 1_animal
 │   │   │   │   │   ├── 111000000000.jpg
-│   │   │   │   ├── 2_human
-│   │   │   │   │   ├── 112000000000.jpg
-│   │   ├── 2_add_object_80
-│   │   │   ├── 1_artificial
-│   │   │   │   ├── 1_animal
-│   │   │   │   │   ├── 211000000000.jpg
+│   │   │   ├── 2_add_object_80
+│   │   │   │   ├── 1_artificial
+│   │   │   │   │   ├── 1_animal
+│   │   │   │   │   │   ├── 211000000000.jpg
         ...
 │   ├── mapping_file.json
 │   └── masks
@@ -204,7 +204,7 @@ As we all know, edited results are affected by many parameters and even random s
 | use_cache | true | Enable caching mechanism to accelerate inference |
 | num_inference_steps | 28 | Total number of denoising steps in diffusion process |
 | cascade_num | 1/3/5 | Number of cascade levels for region scoring |
-| fresh_ratio | 0.1 | Ratio of cache entries to refresh each step, higher value caused lower speed. |
+| fresh_ratio | 0.1 | Ratio of cache entries to refresh each step, higher value causes lower speed. |
 | fresh_threshold | 2/3 | Interval for complete cache refresh |
 | soft_fresh_weight | 0.25 | Weight factor for soft cache refreshing |
 | tailing_step | 1 | Step interval for tailing cache updates |
